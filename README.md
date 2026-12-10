@@ -10,7 +10,7 @@ Es un espacio de aprendizaje continuo orientado a profundizar conocimientos, exp
 
 Los contenidos pueden incluir investigaciones conceptuales, análisis de casos, revisión de aplicaciones, exploración de tecnologías y documentación de conocimientos adquiridos.
 
-## 🔎 Research Areas
+## 🔎 Algunas areas de interes
 
 ### 01. Análisis de Datos en Distintas Industrias
 
